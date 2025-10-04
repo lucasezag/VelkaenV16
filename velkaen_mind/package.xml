@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>velkaen_mind</name>
+  <version>0.0.1</version>
+  <description>Machine B reasoning and will</description>
+  <maintainer email="you@example.com">you</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <build_depend>ament_cmake_python</build_depend>
+
+  <depend>rclpy</depend>
+  <depend>std_msgs</depend>
+  <depend>velkaen_msgs</depend>
+
+  <exec_depend>python3-numpy</exec_depend>
+
+  <export/>
+</package>
